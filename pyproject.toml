@@ -1,0 +1,33 @@
+[project]
+name = "rag-against-the-machine"
+version = "0.1.0"
+description = "RAG system answering questions about the vLLM codebase"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bm25s",
+    "fire",
+    "pydantic>=2",
+    "pystemmer",
+    "torch",
+    "tqdm",
+    "transformers>=4.51",
+]
+
+[dependency-groups]
+dev = [
+    "flake8",
+    "mypy",
+]
+
+# CPU-only torch: avoids downloading several GB of GPU libraries
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.mypy]
+exclude = ["^data/", "^\\.venv/"]
