@@ -62,7 +62,8 @@ def build_index(
 
     retriever = bm25s.BM25()
     retriever.index(tokens)
-
+    Path("data/processed").mkdir(parents=True, exist_ok=True)
+    file = open("chunks.json")
 
 
 
