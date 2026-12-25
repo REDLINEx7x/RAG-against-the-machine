@@ -23,7 +23,6 @@ def chunk_file(file_path: str, content: str, max_chunk_size: int = 2000) -> list
             )
     elif file_path.endswith((".md", ".txt")):
         sections = find_sections(content)
-        #pieces: list[tuple[int, int]] = []
         for s, e in sections:
             pieces.extend(split_large_section(content, s, e, max_chunk_size))
         for start, end in merge_sections(pieces, max_chunk_size):

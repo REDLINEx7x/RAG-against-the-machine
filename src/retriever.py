@@ -1,21 +1,20 @@
+import json
+import bm25s
+from pathlib import Path
+from tqdm import tqdm
 from .indexing import tokenizer
-from pathlib import Path
-import bm25s
-import json
-from .models import MinimalSource
-
-import json
-from pathlib import Path
-
-import bm25s
-
-from .models import MinimalSource
+from .models import (
+    RagDataset,
+    MinimalSource,
+    MinimalSearchResults,
+    StudentSearchResults,
+)
 
 
 def load_index(
-    index_path: str = "data/processed"
-) -> tuple[bm25s.BM25, list[MinimalSource]]:
-    """Load the BM25 index and chunk metadata."""
+        index_path: str = "data/processed"
+        ) -> tuple[bm25s.BM25, list[MinimalSource]]:
+
     idx_path = Path(index_path)
 
     bm25_path = idx_path / "bm25_index"
@@ -43,16 +42,16 @@ def load_index(
 
     return retriever, metadata
 
+
+
 def search(
         query: str,
         retriever: bm25s.BM25,
-        metadata: list[dict],
+        metadata: list[MinimalSource],
         k: int = 5
     ) -> list[MinimalSource]:
 
     if not isinstance(query, str):
-        return []
-    if not isinstance(k, int):
         return []
     if not query or k <= 0 or not metadata:
         return []
@@ -62,17 +61,70 @@ def search(
     q_tokens = tokenizer(query)
     if not q_tokens:
         return []
-    retriever = bm25s.BM25.load(
-        "data/processed/bm25_index"
-        )
-    results, scores = retriever.retrieve([tokens], k=k,  show_progress=False)
+    #retriever = bm25s.BM25.load(
+    #    "data/processed/bm25_index"
+    #    )
+    results, scores = retriever.retrieve([q_tokens], k=k,  show_progress=False)
 
     sources = []
     for doc_id, score in zip(results[0], scores[0]):
         if score <= 0:
             continue
-    for doc_id in results[0]:
-        chunk = metadata[int(doc_id)]
-        sources.append(chunk)
+        for doc_id in results[0]:
+            chunk = metadata[int(doc_id)]
+            sources.append(chunk)
 
     return sources
+
+
+
+def search_dataset(
+        dataset_path: str,
+        k: int,
+        save_directory: str,
+        index_path: str = "data/processed"
+    ) -> None:
+
+    path = Path(dataset_path)
+
+    if not path.is_file():
+        raise FileNotFoundError(f"Dataset not found: {dataset_path}")
+    if type(k) is not int or k <= 0:
+        raise ValueError("k must be a positive integer")
+
+    results = []
+    data_dict = {}
+    with path.open("r", encoding="utf-8") as file:
+        data_dict = json.load(file)
+
+    dataset = RagDataset.model_validate(data_dict)
+    retriever, metadata = load_index(index_path)
+
+    for question in tqdm(dataset.rag_questions):
+        sources = search(
+            question.question,
+            retriever,
+            metadata,
+            k
+        )
+        results.append(
+            MinimalSearchResults(
+                question_id=question.question_id,
+                question=question.question,
+                retrieved_sources=source
+            )
+        )
+
+    output = StudentSearchResults(
+        search_results=results,
+        k=k
+    )
+
+    output_dir = Path(save_directory)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    output_file = output_dir / Path(dataset_path).name
+    output_file.write_text(
+        output.model_dump_json(indent=2),
+        encoding="utf-8"
+    )

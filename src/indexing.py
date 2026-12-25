@@ -68,6 +68,10 @@ def build_index(
 
 
 
+
+
+
+
 def tokenizer(text: str) -> list[str]:
     """Tokenize text for BM25 search with code-aware splitting."""
     tokens: list[str] = []
