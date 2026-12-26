@@ -9,6 +9,7 @@ from .models import (
     MinimalSearchResults,
     StudentSearchResults,
 )
+from typing import List
 
 
 def load_index(
@@ -67,12 +68,12 @@ def search(
     results, scores = retriever.retrieve([q_tokens], k=k,  show_progress=False)
 
     sources = []
-    for doc_id, score in zip(results[0], scores[0]):
-        if score <= 0:
-            continue
-        for doc_id in results[0]:
-            chunk = metadata[int(doc_id)]
-            sources.append(chunk)
+    #for doc_id, score in zip(results[0], scores[0]):
+    #    if score <= 0:
+    #        continue
+    for doc_id in results[0][:k]:
+        chunk = metadata[int(doc_id)]
+        sources.append(chunk)
 
     return sources
 
@@ -111,7 +112,7 @@ def search_dataset(
             MinimalSearchResults(
                 question_id=question.question_id,
                 question=question.question,
-                retrieved_sources=source
+                retrieved_sources=sources
             )
         )
 

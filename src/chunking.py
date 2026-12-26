@@ -190,4 +190,4 @@ def _get_line_starts(content):
         offset += len(line)
         line_start.append(offset)
 
-    return line_start
+    return line_start 

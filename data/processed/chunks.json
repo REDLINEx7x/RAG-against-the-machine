@@ -1,0 +1,682 @@
+[
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 0,
+    "last_character_index": 1885
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 1885,
+    "last_character_index": 2936
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 2936,
+    "last_character_index": 4785
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 4785,
+    "last_character_index": 6744
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 6744,
+    "last_character_index": 8558
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 8558,
+    "last_character_index": 10360
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 10360,
+    "last_character_index": 12282
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 12282,
+    "last_character_index": 13990
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 13990,
+    "last_character_index": 15856
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 15856,
+    "last_character_index": 17628
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 17628,
+    "last_character_index": 19574
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 19574,
+    "last_character_index": 21387
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 21387,
+    "last_character_index": 23386
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 23386,
+    "last_character_index": 24868
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 24868,
+    "last_character_index": 26408
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 26408,
+    "last_character_index": 28291
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 28291,
+    "last_character_index": 30273
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 30273,
+    "last_character_index": 31893
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 31893,
+    "last_character_index": 32563
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 32563,
+    "last_character_index": 34206
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 34206,
+    "last_character_index": 36051
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 36051,
+    "last_character_index": 37380
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 37380,
+    "last_character_index": 39246
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 39246,
+    "last_character_index": 40718
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 40718,
+    "last_character_index": 42555
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 42555,
+    "last_character_index": 43964
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 43964,
+    "last_character_index": 45571
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 45571,
+    "last_character_index": 46492
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 46492,
+    "last_character_index": 48061
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 48061,
+    "last_character_index": 48806
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 48806,
+    "last_character_index": 50711
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 50711,
+    "last_character_index": 51368
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 51368,
+    "last_character_index": 53244
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 53244,
+    "last_character_index": 53924
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 53924,
+    "last_character_index": 55724
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 55724,
+    "last_character_index": 57637
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 57637,
+    "last_character_index": 59300
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 59300,
+    "last_character_index": 61115
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 61115,
+    "last_character_index": 62623
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 62623,
+    "last_character_index": 63654
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 63654,
+    "last_character_index": 65534
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 65534,
+    "last_character_index": 67303
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 67303,
+    "last_character_index": 69219
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 69219,
+    "last_character_index": 71219
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 71219,
+    "last_character_index": 73190
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 73190,
+    "last_character_index": 74644
+  },
+  {
+    "file_path": "data/raw/_custom_ops.py",
+    "first_character_index": 74644,
+    "last_character_index": 75763
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 0,
+    "last_character_index": 1471
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 1471,
+    "last_character_index": 2669
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 2669,
+    "last_character_index": 4608
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 4608,
+    "last_character_index": 5806
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 5806,
+    "last_character_index": 7734
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 7734,
+    "last_character_index": 8822
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 8822,
+    "last_character_index": 10064
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 10064,
+    "last_character_index": 11873
+  },
+  {
+    "file_path": "data/raw/_ipex_ops.py",
+    "first_character_index": 11873,
+    "last_character_index": 12395
+  },
+  {
+    "file_path": "data/raw/beam_search.py",
+    "first_character_index": 0,
+    "last_character_index": 1827
+  },
+  {
+    "file_path": "data/raw/beam_search.py",
+    "first_character_index": 1827,
+    "last_character_index": 2639
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 0,
+    "last_character_index": 1989
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 1989,
+    "last_character_index": 3989
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 3989,
+    "last_character_index": 5297
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 5297,
+    "last_character_index": 6353
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 6353,
+    "last_character_index": 8061
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 8061,
+    "last_character_index": 9990
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 9990,
+    "last_character_index": 10679
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 10679,
+    "last_character_index": 12658
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 12658,
+    "last_character_index": 14146
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 14146,
+    "last_character_index": 15935
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 15935,
+    "last_character_index": 16980
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 16980,
+    "last_character_index": 18675
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 18675,
+    "last_character_index": 19247
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 19247,
+    "last_character_index": 20787
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 20787,
+    "last_character_index": 22328
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 22328,
+    "last_character_index": 24109
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 24109,
+    "last_character_index": 24535
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 24535,
+    "last_character_index": 26475
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 26475,
+    "last_character_index": 27532
+  },
+  {
+    "file_path": "data/raw/collect_env.py",
+    "first_character_index": 27532,
+    "last_character_index": 28526
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 0,
+    "last_character_index": 219
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 219,
+    "last_character_index": 2188
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 2188,
+    "last_character_index": 4181
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 4181,
+    "last_character_index": 6139
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 6139,
+    "last_character_index": 7685
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 7685,
+    "last_character_index": 8753
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 8753,
+    "last_character_index": 10538
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 10538,
+    "last_character_index": 12462
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 12462,
+    "last_character_index": 14377
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 14377,
+    "last_character_index": 16239
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 16239,
+    "last_character_index": 18227
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 18227,
+    "last_character_index": 20047
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 20047,
+    "last_character_index": 22046
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 22046,
+    "last_character_index": 23999
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 23999,
+    "last_character_index": 25922
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 25922,
+    "last_character_index": 27840
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 27840,
+    "last_character_index": 29606
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 29606,
+    "last_character_index": 31431
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 31431,
+    "last_character_index": 33361
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 33361,
+    "last_character_index": 35119
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 35119,
+    "last_character_index": 37106
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 37106,
+    "last_character_index": 38760
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 38760,
+    "last_character_index": 40637
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 40637,
+    "last_character_index": 42316
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 42316,
+    "last_character_index": 44151
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 44151,
+    "last_character_index": 45976
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 45976,
+    "last_character_index": 47582
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 47582,
+    "last_character_index": 49422
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 49422,
+    "last_character_index": 50492
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 50492,
+    "last_character_index": 52481
+  },
+  {
+    "file_path": "data/raw/envs.py",
+    "first_character_index": 52481,
+    "last_character_index": 52614
+  },
+  {
+    "file_path": "data/raw/logger.py",
+    "first_character_index": 0,
+    "last_character_index": 1853
+  },
+  {
+    "file_path": "data/raw/logger.py",
+    "first_character_index": 1853,
+    "last_character_index": 3316
+  },
+  {
+    "file_path": "data/raw/logger.py",
+    "first_character_index": 3316,
+    "last_character_index": 5179
+  },
+  {
+    "file_path": "data/raw/logger.py",
+    "first_character_index": 5179,
+    "last_character_index": 7069
+  },
+  {
+    "file_path": "data/raw/logger.py",
+    "first_character_index": 7069,
+    "last_character_index": 8115
+  },
+  {
+    "file_path": "data/raw/logits_process.py",
+    "first_character_index": 0,
+    "last_character_index": 1926
+  },
+  {
+    "file_path": "data/raw/logits_process.py",
+    "first_character_index": 1926,
+    "last_character_index": 3777
+  },
+  {
+    "file_path": "data/raw/logits_process.py",
+    "first_character_index": 3777,
+    "last_character_index": 4440
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 0,
+    "last_character_index": 1815
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 1815,
+    "last_character_index": 3483
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 3483,
+    "last_character_index": 4677
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 4677,
+    "last_character_index": 6118
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 6118,
+    "last_character_index": 7978
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 7978,
+    "last_character_index": 9371
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 9371,
+    "last_character_index": 10728
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 10728,
+    "last_character_index": 12110
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 12110,
+    "last_character_index": 13845
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 13845,
+    "last_character_index": 15707
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 15707,
+    "last_character_index": 16618
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 16618,
+    "last_character_index": 18095
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 18095,
+    "last_character_index": 19873
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 19873,
+    "last_character_index": 21363
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 21363,
+    "last_character_index": 23234
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 23234,
+    "last_character_index": 24707
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 24707,
+    "last_character_index": 26472
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 26472,
+    "last_character_index": 27676
+  },
+  {
+    "file_path": "data/raw/ragsubject.md",
+    "first_character_index": 27676,
+    "last_character_index": 29590
+  }
+]

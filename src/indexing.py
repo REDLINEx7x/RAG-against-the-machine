@@ -2,6 +2,7 @@ import re
 from pathlib import Path
 from .chunking import chunk_file
 import bm25s
+import json
 
 def discover_files(root_path: str):
 
@@ -28,7 +29,7 @@ def load_file(file_path: str) -> str:
 
     if not path.exists():
         raise FileNotFoundError(f"file not found {file_path}")
-    if psth.is_file:
+    if path.is_file():
         with open(path, "r", encoding="utf-8", newline="") as file:
             content = file.read()
 
@@ -43,7 +44,7 @@ def build_index(
 
 
     chunk_data = []
-    tokens = []
+    tokens: list[list[str]]= []
     paths = discover_files(root_path)
     for path in paths:
 
@@ -52,23 +53,24 @@ def build_index(
         for chunk in chunks:
             chunk_data.append({
                 "file_path": chunk.file_path,
-                "first_character_index": chunk.first_character_index,
-                "last_character_index": chunk.last_character_index,
+                "first_character_index": chunk.start,
+                "last_character_index": chunk.end,
             })
-            tokens.append(tokenize(chunk.text))
+            tokens.append(tokenizer(chunk.text))
 
     if not tokens:
-        return
+        raise("something happend hhhhh")
 
     retriever = bm25s.BM25()
     retriever.index(tokens)
-    Path("data/processed").mkdir(parents=True, exist_ok=True)
-    file = open("chunks.json")
+    output = Path(output_path)
+    output.mkdir(parents=True, exist_ok=True)
+    retriever.save(str(output / "bm25_index"))
 
-
-
-
-
+    with (output / "chunks.json").open(
+        "w", encoding="utf-8"
+    ) as file:
+        json.dump(chunk_data, file, indent=2)
 
 
 

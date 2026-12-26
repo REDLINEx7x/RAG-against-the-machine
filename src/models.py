@@ -1,4 +1,5 @@
 from pydantic import BaseModel, ValidationError, Field
+from typing import List
 
 
 class MinimalSource(BaseModel):
