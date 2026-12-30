@@ -43,8 +43,6 @@ class StudentSearchResultsAndAnswer(BaseModel):
     k: int
 
 
-from pydantic import BaseModel, Field, model_validator
-
 
 class Chunk(BaseModel):
 
